@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>조관용 | 모바일 포렌식 · 정보보안</title>
-<meta name="description" content="모바일 포렌식 및 글로벌 기술지원 전문가 조관용의 포트폴리오">
+<title>조관용 | 정보보안 전문가</title>
+<meta name="description" content="디지털 포렌식 · 취약점 분석 · 글로벌 보안 위협 대응 전문가 조관용의 포트폴리오">
 <style>
 :root {
   --navy: #1A3560;
@@ -14,111 +14,84 @@
   --text: #1e293b;
   --sub: #64748b;
   --border: #e2e8f0;
-  --white: #ffffff;
+  --green: #059669;
+  --green-light: #ECFDF5;
 }
-
 * { margin: 0; padding: 0; box-sizing: border-box; }
-
-body {
-  font-family: 'Malgun Gothic', '맑은 고딕', -apple-system, sans-serif;
-  color: var(--text);
-  background: #f1f5f9;
-  font-size: 15px;
-  line-height: 1.7;
-}
+body { font-family: 'Malgun Gothic', '맑은 고딕', -apple-system, sans-serif; color: var(--text); background: #f1f5f9; font-size: 15px; line-height: 1.7; }
 
 /* ── 네비 ── */
-nav {
-  position: fixed; top: 0; left: 0; right: 0;
-  background: var(--navy);
-  padding: 0 32px;
-  height: 56px;
-  display: flex; align-items: center; justify-content: space-between;
-  z-index: 100;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
-}
+nav { position: fixed; top: 0; left: 0; right: 0; background: var(--navy); padding: 0 32px; height: 56px; display: flex; align-items: center; justify-content: space-between; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.25); }
 .nav-logo { color: #fff; font-weight: 800; font-size: 17px; letter-spacing: 1px; }
-.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links { display: flex; gap: 24px; list-style: none; }
 .nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 13px; transition: color 0.2s; }
 .nav-links a:hover { color: #fff; }
 
 /* ── 히어로 ── */
-.hero {
-  background: linear-gradient(135deg, var(--dark) 0%, var(--navy) 60%, #1e40af 100%);
-  padding: 120px 24px 72px;
-  text-align: center;
-  color: #fff;
-}
-.hero-badge {
-  display: inline-block;
-  background: rgba(255,255,255,0.12);
-  border: 1px solid rgba(255,255,255,0.25);
-  color: rgba(255,255,255,0.9);
-  padding: 4px 16px;
-  border-radius: 20px;
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
+.hero { background: linear-gradient(135deg, var(--dark) 0%, var(--navy) 60%, #1e40af 100%); padding: 120px 24px 72px; text-align: center; color: #fff; }
+.hero-badge { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.9); padding: 4px 16px; border-radius: 20px; font-size: 11px; letter-spacing: 2px; margin-bottom: 20px; }
 .hero h1 { font-size: clamp(36px, 7vw, 64px); font-weight: 900; letter-spacing: 6px; margin-bottom: 12px; }
-.hero p { font-size: clamp(14px, 2.5vw, 18px); color: rgba(255,255,255,0.75); margin-bottom: 32px; }
-.hero-contacts {
-  display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;
-  font-size: 13px; color: rgba(255,255,255,0.7);
-}
+.hero-sub { font-size: clamp(13px, 2vw, 16px); color: rgba(255,255,255,0.65); margin-bottom: 28px; line-height: 1.8; }
+.hero-contacts { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; font-size: 13px; color: rgba(255,255,255,0.7); }
 .hero-contacts span { display: flex; align-items: center; gap: 5px; }
 
 /* ── KPI 배너 ── */
-.kpi-bar {
-  background: var(--blue);
-  padding: 20px 24px;
-  display: flex; justify-content: center; gap: 0;
-  flex-wrap: wrap;
-}
-.kpi-item {
-  text-align: center; padding: 0 36px;
-  border-right: 1px solid rgba(255,255,255,0.2);
-  color: #fff;
-}
+.kpi-bar { background: var(--blue); padding: 20px 24px; display: flex; justify-content: center; flex-wrap: wrap; }
+.kpi-item { text-align: center; padding: 0 36px; border-right: 1px solid rgba(255,255,255,0.2); color: #fff; }
 .kpi-item:last-child { border-right: none; }
 .kpi-num { font-size: 28px; font-weight: 900; line-height: 1.1; }
 .kpi-lbl { font-size: 11px; color: rgba(255,255,255,0.8); margin-top: 2px; }
 
-/* ── 컨테이너 ── */
+/* ── 공통 ── */
 .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
-
-/* ── 섹션 공통 ── */
 section { padding: 56px 0; }
 section:nth-child(even) { background: #fff; }
-.section-label {
-  font-size: 11px; font-weight: 700; letter-spacing: 3px;
-  color: var(--blue); text-transform: uppercase; margin-bottom: 6px;
-}
+.section-label { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--blue); text-transform: uppercase; margin-bottom: 6px; }
 .section-title { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 28px; }
 
 /* ── 자기소개 ── */
-.intro-box {
-  background: var(--blue-light);
-  border-left: 4px solid var(--blue);
-  padding: 24px 28px;
-  border-radius: 0 8px 8px 0;
-  font-size: 14.5px;
-  line-height: 1.9;
-  color: #334155;
-}
+.intro-box { background: var(--blue-light); border-left: 4px solid var(--blue); padding: 24px 28px; border-radius: 0 8px 8px 0; font-size: 14.5px; line-height: 1.9; color: #334155; }
+
+/* ── 보안 전문분야 카드 ── */
+.domain-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 32px; }
+@media (max-width: 600px) { .domain-grid { grid-template-columns: 1fr; } }
+.domain-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; border-top: 3px solid var(--blue); }
+.domain-card.green { border-top-color: var(--green); }
+.domain-icon { font-size: 22px; margin-bottom: 10px; }
+.domain-title { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+.domain-desc { font-size: 12.5px; color: var(--sub); line-height: 1.7; }
+.domain-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+.domain-tag { background: var(--blue-light); color: var(--blue); font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 10px; }
+.domain-tag.green { background: var(--green-light); color: var(--green); }
 
 /* ── 스킬 ── */
-.skills { display: flex; flex-wrap: wrap; gap: 10px; }
-.skill-tag {
-  background: var(--navy);
-  color: #fff;
-  padding: 6px 16px;
-  border-radius: 20px;
-  font-size: 13px;
-  font-weight: 500;
-}
+.skill-group { margin-bottom: 18px; }
+.skill-group-label { font-size: 11px; font-weight: 700; color: var(--sub); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-tag { background: var(--navy); color: #fff; padding: 5px 14px; border-radius: 20px; font-size: 12.5px; font-weight: 500; }
+.skill-tag.tool { background: #334155; }
+.skill-tag.lang { background: var(--green); }
 
-/* ── 정보 그리드 (학력·자격증) ── */
+/* ── 경력 카드 ── */
+.career-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; margin-bottom: 20px; position: relative; overflow: hidden; }
+.career-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--blue); }
+.career-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 6px; flex-wrap: wrap; gap: 6px; }
+.career-company { font-size: 18px; font-weight: 800; color: var(--navy); }
+.career-period { background: var(--blue-light); color: var(--blue); font-size: 12px; font-weight: 600; padding: 3px 12px; border-radius: 12px; white-space: nowrap; }
+.career-role { font-size: 13px; color: var(--sub); margin-bottom: 16px; }
+.kpi-inline { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.kpi-inline-card { flex: 1; min-width: 100px; border: 1.5px solid var(--navy); border-radius: 8px; text-align: center; padding: 10px 8px; }
+.kpi-inline-num { font-size: 22px; font-weight: 900; color: var(--navy); line-height: 1.1; }
+.kpi-inline-lbl { font-size: 11px; color: var(--sub); margin-top: 2px; }
+.bl { list-style: none; }
+.bl li { padding: 5px 0 5px 18px; position: relative; font-size: 14px; color: #334155; border-bottom: 1px solid #f8fafc; }
+.bl li:last-child { border-bottom: none; }
+.bl li::before { content: "–"; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
+.hl { font-weight: 700; color: var(--navy); }
+.gallery-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; padding: 8px 18px; background: var(--blue-light); color: var(--blue); border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; transition: background 0.2s; }
+.gallery-link:hover { background: #dbeafe; }
+
+/* ── 학력/자격증 ── */
 .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 @media (max-width: 600px) { .info-grid { grid-template-columns: 1fr; } }
 .info-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 20px 24px; }
@@ -129,156 +102,60 @@ section:nth-child(even) { background: #fff; }
 .info-row .nm { font-weight: 600; }
 .info-row .sub { font-size: 12px; color: var(--sub); }
 
-/* ── 경력 카드 ── */
-.career-card {
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 28px 32px;
-  margin-bottom: 20px;
-  position: relative;
-  overflow: hidden;
-}
-.career-card::before {
-  content: '';
-  position: absolute; left: 0; top: 0; bottom: 0;
-  width: 4px; background: var(--blue);
-}
-.career-top {
-  display: flex; justify-content: space-between; align-items: flex-start;
-  margin-bottom: 6px;
-  flex-wrap: wrap; gap: 6px;
-}
-.career-company { font-size: 18px; font-weight: 800; color: var(--navy); }
-.career-period {
-  background: var(--blue-light);
-  color: var(--blue);
-  font-size: 12px; font-weight: 600;
-  padding: 3px 12px; border-radius: 12px;
-  white-space: nowrap;
-}
-.career-role { font-size: 13px; color: var(--sub); margin-bottom: 18px; }
-
-/* KPI 인라인 */
-.kpi-inline { display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
-.kpi-inline-card {
-  flex: 1; min-width: 100px;
-  border: 1.5px solid var(--navy);
-  border-radius: 8px;
-  text-align: center; padding: 10px 8px;
-}
-.kpi-inline-num { font-size: 22px; font-weight: 900; color: var(--navy); line-height: 1.1; }
-.kpi-inline-lbl { font-size: 11px; color: var(--sub); margin-top: 2px; }
-
-/* 불릿 */
-.bl { list-style: none; }
-.bl li {
-  padding: 5px 0 5px 18px;
-  position: relative;
-  font-size: 14px;
-  color: #334155;
-  border-bottom: 1px solid #f8fafc;
-}
-.bl li:last-child { border-bottom: none; }
-.bl li::before { content: "–"; position: absolute; left: 0; color: var(--blue); font-weight: 700; }
-.hl { font-weight: 700; color: var(--navy); }
-
-/* ── 사진 갤러리 ── */
-.photo-section { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); }
-.photo-section-title { font-size: 12px; font-weight: 700; color: var(--sub); letter-spacing: 1px; margin-bottom: 10px; }
-.photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
-.photo-grid img {
-  width: 100%; height: 160px; object-fit: cover;
-  border-radius: 8px; border: 1px solid var(--border);
-  display: block;
-}
-.photo-cap { font-size: 11px; color: var(--sub); text-align: center; margin-top: 4px; }
-
-/* 우수사원 */
-.award-block {
-  display: flex; gap: 20px; align-items: flex-start;
-  background: var(--blue-light);
-  border-radius: 10px; padding: 20px;
-  margin-top: 14px;
-}
-.award-block img {
-  width: 120px; height: 148px;
-  object-fit: cover; object-position: center top;
-  border-radius: 8px; border: 1px solid var(--border);
-  flex-shrink: 0;
-}
-.award-info { flex: 1; }
-.award-info .title { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
-.award-info .desc { font-size: 13px; color: #334155; line-height: 1.7; }
-
 /* ── 기타 활동 ── */
-.act-list { display: flex; flex-direction: column; gap: 0; }
-.act-item {
-  display: flex; gap: 16px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--border);
-  font-size: 14px;
-}
+.act-list { display: flex; flex-direction: column; }
+.act-item { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
 .act-item:last-child { border-bottom: none; }
 .act-dt { color: var(--sub); min-width: 110px; font-size: 12px; padding-top: 2px; }
 .act-main .nm { font-weight: 700; color: var(--navy); }
 .act-main .sub { font-size: 12.5px; color: var(--sub); margin-top: 2px; }
 
 /* ── 푸터 ── */
-footer {
-  background: var(--dark);
-  color: rgba(255,255,255,0.5);
-  text-align: center;
-  padding: 28px 24px;
-  font-size: 13px;
-}
+footer { background: var(--dark); color: rgba(255,255,255,0.5); text-align: center; padding: 28px 24px; font-size: 13px; }
 footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
 
 /* ── 반응형 ── */
 @media (max-width: 640px) {
   nav { padding: 0 16px; }
-  .nav-links { gap: 16px; }
-  .kpi-bar { gap: 16px; }
+  .nav-links { gap: 14px; }
   .kpi-item { padding: 0 16px; }
-  .career-card { padding: 20px 20px; }
-  .award-block { flex-direction: column; }
-  .award-block img { width: 100%; height: 200px; }
-  .photo-grid img { height: 120px; }
+  .career-card { padding: 20px 18px; }
 }
 </style>
 </head>
 <body>
 
-<!-- 네비게이션 -->
 <nav>
   <div class="nav-logo">조관용</div>
   <ul class="nav-links">
     <li><a href="#about">소개</a></li>
+    <li><a href="#expertise">전문분야</a></li>
     <li><a href="#career">경력</a></li>
     <li><a href="#education">학력</a></li>
-    <li><a href="#activities">활동</a></li>
+    <li><a href="gallery.html">갤러리</a></li>
   </ul>
 </nav>
 
-<!-- 히어로 -->
 <div class="hero">
-  <div class="hero-badge">INFORMATION SECURITY · MOBILE FORENSICS</div>
+  <div class="hero-badge">DIGITAL FORENSICS · VULNERABILITY ANALYSIS · THREAT INTELLIGENCE</div>
   <h1>조 관 용</h1>
-  <p>모바일 포렌식 | 글로벌 기술지원 전문가 &nbsp;·&nbsp; 정보보호학 전공 &nbsp;·&nbsp; 총 경력 5년 5개월</p>
+  <div class="hero-sub">
+    정보보안 전문가 &nbsp;|&nbsp; 세종대학교 정보보호학과 &nbsp;|&nbsp; 총 경력 5년 5개월<br>
+    모바일 포렌식 R&amp;D · 취약점 분석 · 글로벌 보안 위협 대응
+  </div>
   <div class="hero-contacts">
     <span>📧 kwanyongcho7@naver.com</span>
     <span>📱 010-9561-9061</span>
     <span>📍 서울 노원구</span>
-    <span>🎂 1996년생 (만 29세)</span>
+    <span>🎓 세종대 정보보호학과</span>
   </div>
 </div>
 
-<!-- KPI 배너 -->
 <div class="kpi-bar">
-  <div class="kpi-item"><div class="kpi-num">200H+</div><div class="kpi-lbl">2025 연간 교육시간</div></div>
+  <div class="kpi-item"><div class="kpi-num">200H+</div><div class="kpi-lbl">연간 보안 교육시간</div></div>
   <div class="kpi-item"><div class="kpi-num">300+</div><div class="kpi-lbl">연간 기술지원 처리</div></div>
   <div class="kpi-item"><div class="kpi-num">30+</div><div class="kpi-lbl">담당 국가 수</div></div>
-  <div class="kpi-item"><div class="kpi-num">5yr+</div><div class="kpi-lbl">총 경력</div></div>
+  <div class="kpi-item"><div class="kpi-num">5yr+</div><div class="kpi-lbl">보안 분야 경력</div></div>
 </div>
 
 <!-- 자기소개 -->
@@ -287,125 +164,150 @@ footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
     <div class="section-label">About</div>
     <div class="section-title">자기소개</div>
     <div class="intro-box">
-      세종대학교 정보보호학과를 우수한 성적(4.14/4.5)으로 졸업하였습니다. ㈜지엠디소프트 개발4팀에서 모바일 데이터 획득 기술 연구 및 안드로이드 취약점 분석을 수행하며 정보보안의 기초를 다졌고, 이후 글로벌사업팀으로 이동하여 해외 법집행기관 대상 기술지원과 사용자 교육을 담당하며 글로벌사업팀 최초 2023년 우수 사원으로 선정되기도 하였습니다.<br><br>
-      현재는 글로벌사업팀에서 전 세계 수사기관 및 경찰을 대상으로 모바일 포렌식 소프트웨어 교육과 기술지원을 수행하고 있습니다. 2025년 기준 200시간 이상 모바일 포렌식 관련 교육을 진행하였으며, 인도네시아·홍콩·방글라데시·브루나이 등 30여 개국 이상의 고객을 담당하였습니다. 약 5년의 전 세계 수사기관을 고객으로 해왔던 경험으로 포렌식과 보안의 실무에 깊이 이해하였고, 이를 바탕으로 보안 업무에 더 직접적으로 기여하고 싶어 지원하게 되었습니다. 정보보안 분야에서 기술과 공익의 접점을 찾아 지속적으로 성장하는 전문가가 되겠습니다.
+      세종대학교 정보보호학과를 우수한 성적(4.14/4.5)으로 졸업하고, 모바일 포렌식 R&amp;D부터 글로벌 보안 위협 대응까지 정보보안의 기술·현장 양면을 경험한 전문가입니다.<br><br>
+      ㈜한컴위드 개발4팀에서 <strong>안드로이드 취약점 분석, 앱 데이터 복호화, 역공학 기반 보안 연구</strong>를 수행하며 공격자 관점의 기술적 이해를 갖추었습니다. 이후 글로벌사업팀으로 이동하여 <strong>30개국 이상의 법집행기관 및 수사기관</strong>을 대상으로 모바일 포렌식 솔루션 교육과 기술지원을 수행하며 다양한 국가의 보안 위협 환경을 직접 경험하였습니다.<br><br>
+      취약점을 연구하는 공격자의 시각과, 현장에서 보안 솔루션을 운용하는 방어자의 시각을 동시에 갖춘 보안 전문가로서 정보보안 기획·운영 분야에 기여하고자 합니다.
+    </div>
+  </div>
+</section>
+
+<!-- 보안 전문분야 -->
+<section id="expertise" style="background:#fff;">
+  <div class="container">
+    <div class="section-label">Security Expertise</div>
+    <div class="section-title">보안 전문 분야</div>
+
+    <div class="domain-grid">
+      <div class="domain-card">
+        <div class="domain-icon">🔍</div>
+        <div class="domain-title">디지털 포렌식 (DFIR)</div>
+        <div class="domain-desc">모바일 기기 데이터 획득 기술 연구 및 포렌식 소프트웨어(MD-NEXT, MD-LIVE) 운영 전문성. 전 세계 수사기관 대상 포렌식 절차 및 증거 수집 교육.</div>
+        <div class="domain-tags">
+          <span class="domain-tag">Mobile Forensics</span>
+          <span class="domain-tag">Data Acquisition</span>
+          <span class="domain-tag">MD-NEXT/LIVE</span>
+        </div>
+      </div>
+
+      <div class="domain-card">
+        <div class="domain-icon">🛡️</div>
+        <div class="domain-title">취약점 분석</div>
+        <div class="domain-desc">Android OS 권한 상승 및 데이터 추출 취약점 연구. IDA/Ghidra를 활용한 앱 역공학 분석. 드론·IoT 기기 데이터 복호화 분석 수행.</div>
+        <div class="domain-tags">
+          <span class="domain-tag">Android Vuln</span>
+          <span class="domain-tag">Reverse Engineering</span>
+          <span class="domain-tag">IDA / Ghidra</span>
+        </div>
+      </div>
+
+      <div class="domain-card green">
+        <div class="domain-icon">🌐</div>
+        <div class="domain-title">글로벌 위협 인텔리전스</div>
+        <div class="domain-desc">30개국 이상 법집행기관과의 협업을 통해 국가별 사이버 범죄 동향 및 보안 위협 환경 파악. 글로벌 포렌식·보안 컨퍼런스(미국·유럽) 참가.</div>
+        <div class="domain-tags">
+          <span class="domain-tag green">Threat Intelligence</span>
+          <span class="domain-tag green">Global Security</span>
+          <span class="domain-tag green">Law Enforcement</span>
+        </div>
+      </div>
+
+      <div class="domain-card green">
+        <div class="domain-icon">📋</div>
+        <div class="domain-title">보안 교육 · 기술지원</div>
+        <div class="domain-desc">연 200시간+ 보안 솔루션 교육 설계 및 운영. 연 300건+ 기술지원 처리. 인도네시아 경찰청 120명 대규모 교육 기획·진행. 영어 기반 글로벌 커뮤니케이션.</div>
+        <div class="domain-tags">
+          <span class="domain-tag green">Security Training</span>
+          <span class="domain-tag green">Technical Support</span>
+          <span class="domain-tag green">English (TOEIC 965)</span>
+        </div>
+      </div>
     </div>
 
-    <div style="margin-top: 28px;">
-      <div class="section-label" style="margin-bottom:12px;">Skills</div>
+    <!-- 스킬 -->
+    <div class="section-label" style="margin-bottom:16px;">Technical Skills</div>
+    <div class="skill-group">
+      <div class="skill-group-label">Security & Forensics</div>
       <div class="skills">
         <span class="skill-tag">Mobile Forensics</span>
         <span class="skill-tag">Android Vulnerability Analysis</span>
         <span class="skill-tag">Data Decryption</span>
-        <span class="skill-tag">Python</span>
-        <span class="skill-tag">C</span>
-        <span class="skill-tag">IDA / Ghidra</span>
-        <span class="skill-tag">Confluence / Jira</span>
-        <span class="skill-tag">영어 (TOEIC 965 / OPIC IH)</span>
-        <span class="skill-tag">Communication Skills</span>
+        <span class="skill-tag">Reverse Engineering</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Tools</div>
+      <div class="skills">
+        <span class="skill-tag tool">IDA Pro</span>
+        <span class="skill-tag tool">Ghidra</span>
+        <span class="skill-tag tool">Confluence / Jira</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Programming & Language</div>
+      <div class="skills">
+        <span class="skill-tag lang">Python</span>
+        <span class="skill-tag lang">C</span>
+        <span class="skill-tag lang">영어 (TOEIC 965 / OPIC IH)</span>
       </div>
     </div>
   </div>
 </section>
 
 <!-- 경력 -->
-<section id="career" style="background:#f8fafc;">
+<section id="career">
   <div class="container">
     <div class="section-label">Experience</div>
     <div class="section-title">경력 사항</div>
 
-    <!-- GMDSOFT -->
     <div class="career-card">
       <div class="career-top">
-        <div>
-          <div class="career-company">㈜지엠디소프트 <span style="font-size:13px;font-weight:500;color:var(--sub);">(구.한컴위드) · 글로벌사업팀 기술지원파트</span></div>
-        </div>
+        <div class="career-company">㈜지엠디소프트 <span style="font-size:13px;font-weight:500;color:var(--sub);">(구.한컴위드) · 글로벌사업팀 기술지원파트</span></div>
         <div class="career-period">2023.01 ~ 재직중 · 대리</div>
       </div>
-      <div class="career-role">모바일 포렌식 솔루션(MD-NEXT, MD-LIVE 등)의 해외 수사관 교육, 기술지원, 제품 기획 지원, 해외 전시회 운영</div>
-
+      <div class="career-role">모바일 포렌식 솔루션의 해외 수사기관 보안 교육, 기술지원, 보안 위협 대응 컨설팅, 해외 전시회 운영</div>
       <div class="kpi-inline">
         <div class="kpi-inline-card"><div class="kpi-inline-num">200H+</div><div class="kpi-inline-lbl">2025 연간 교육시간</div></div>
         <div class="kpi-inline-card"><div class="kpi-inline-num">300+</div><div class="kpi-inline-lbl">연간 기술지원 처리</div></div>
         <div class="kpi-inline-card"><div class="kpi-inline-num">30+</div><div class="kpi-inline-lbl">담당 국가</div></div>
       </div>
-
       <ul class="bl">
-        <li><span class="hl">연 200시간 이상</span>의 전 세계 수사기관·경찰 대상 자사 모바일 포렌식 소프트웨어(MD-NEXT, MD-LIVE 등) 교육 수행</li>
-        <li><span class="hl">연 300건 이상</span>의 해외 고객 제품 사용 관련 기술지원 처리</li>
-        <li><span class="hl">연 3회 이상</span>의 해외 전시회 참가 및 자사 부스 운영 (영국, 크로아티아, 미국, 프랑스 등)</li>
-        <li><span class="hl">연 20회 이상</span>의 해외 잠재 고객 및 파트너 대상 제품 온라인/현지 시연</li>
-        <li>해외 파트너사 OEM 소프트웨어(Odyssey LIVE 등) 관련 업무</li>
+        <li><span class="hl">연 200시간 이상</span> 전 세계 수사기관·경찰 대상 모바일 포렌식 소프트웨어(MD-NEXT, MD-LIVE) 보안 교육 수행</li>
+        <li><span class="hl">연 300건 이상</span> 해외 고객 기술지원 처리 (보안 솔루션 운용 장애, 취약점 문의 등)</li>
+        <li><span class="hl">연 3회 이상</span> 해외 보안 컨퍼런스·전시회 참가 및 부스 운영 (영국, 크로아티아, 미국, 프랑스 등)</li>
+        <li><span class="hl">연 20회 이상</span> 해외 잠재 고객 및 파트너 대상 제품 온라인/현지 시연</li>
+        <li>해외 파트너사 OEM 보안 소프트웨어(Odyssey LIVE 등) 관련 업무 지원</li>
         <li><span class="hl">2023년 우수 사원 선정 (㈜지엠디소프트)</span></li>
       </ul>
-
-      <!-- 교육 사진 -->
-      <div class="photo-section">
-        <div class="photo-section-title">▸ 해외 교육 수행</div>
-        <div class="photo-grid">
-          <div>
-            <img src="imgs/edu1.png" alt="인도네시아 교육 수료식">
-            <div class="photo-cap">인도네시아 수사관 대상 교육 수료식</div>
-          </div>
-          <div>
-            <img src="imgs/edu2.jpg" alt="교육 실습 현장">
-            <div class="photo-cap">해외 법집행기관 대상 실습 교육</div>
-          </div>
-        </div>
-
-        <div class="photo-section-title" style="margin-top:8px;">▸ 해외 전시회 참가</div>
-        <div class="photo-grid">
-          <div>
-            <img src="imgs/expo1.png" alt="Techno Security 전시회">
-            <div class="photo-cap">Techno Security &amp; Digital Forensics Conference (미국)</div>
-          </div>
-          <div>
-            <img src="imgs/expo2.jpg" alt="Data Focus 전시회">
-            <div class="photo-cap">Data Focus 전시회 발표 (크로아티아)</div>
-          </div>
-        </div>
-
-        <!-- 우수사원 -->
-        <div class="award-block" style="margin-top:8px;">
-          <img src="imgs/award.png" alt="2023 우수사원">
-          <div class="award-info">
-            <div class="title">🏆 2023년도 우수사원 선정 — ㈜지엠디소프트</div>
-            <div class="desc">글로벌사업팀 최초 우수사원으로 선정.</div>
-          </div>
-        </div>
-      </div>
+      <a href="gallery.html" class="gallery-link">📷 활동 사진 보기 →</a>
     </div>
 
-    <!-- 한컴위드 글로벌사업팀 -->
     <div class="career-card">
       <div class="career-top">
         <div class="career-company">㈜한컴위드 <span style="font-size:13px;font-weight:500;color:var(--sub);">· 글로벌사업팀</span></div>
         <div class="career-period">2022.06 ~ 2023.01 · 사원</div>
       </div>
-      <div class="career-role">개발4팀에서 해외기술지원 역할로 인사이동 후 해외 법집행기관 대상 기술지원 및 사용자 교육 담당</div>
+      <div class="career-role">해외 법집행기관 대상 모바일 포렌식 기술지원 및 보안 솔루션 교육 담당</div>
       <ul class="bl">
-        <li>해외 법집행기관 대상 자사 모바일 포렌식 제품 기술지원</li>
-        <li>해외 사용자 교육 수행 (영어)</li>
+        <li>해외 법집행기관 대상 모바일 포렌식 제품 기술지원 (영어)</li>
+        <li>해외 수사관 대상 포렌식 솔루션 사용자 교육 수행</li>
       </ul>
     </div>
 
-    <!-- 한컴위드 개발4팀 -->
     <div class="career-card">
       <div class="career-top">
         <div class="career-company">㈜한컴위드 <span style="font-size:13px;font-weight:500;color:var(--sub);">· 개발4팀</span></div>
         <div class="career-period">2021.03 ~ 2022.06 · 사원</div>
       </div>
-      <div class="career-role">모바일 포렌식 R&D팀에서 모바일 기기 획득 기술 연구 및 취약점 분석 수행</div>
+      <div class="career-role">모바일 포렌식 R&D팀 — 모바일 기기 취약점 연구 및 데이터 획득 기술 개발</div>
       <ul class="bl">
-        <li>모바일 포렌식 R&D 및 취약점 분석 수행</li>
-        <li>안드로이드 취약점 연구 및 데이터 획득 기술 지원</li>
-        <li>앱 데이터 암호화/복호화 분석</li>
-        <li>드론 등 iOT 데이터 복호화 분석</li>
-        <li>Android 취약점 기반 획득 기술 연구 지원</li>
+        <li>Android OS 권한 상승 취약점 연구 및 데이터 획득 기술 지원</li>
+        <li>앱 데이터 암호화/복호화 분석 (IDA, Ghidra 활용 역공학)</li>
+        <li>드론·IoT 기기 데이터 복호화 분석</li>
+        <li>해외 시장 모바일 기기 보안 취약점 현황 조사</li>
+        <li>신규 획득 가능 데이터 발굴을 통한 포렌식 솔루션 기능 확장 기여</li>
       </ul>
     </div>
 
-    <!-- 인턴 -->
     <div class="career-card">
       <div class="career-top">
         <div class="career-company">㈜한컴위드 <span style="font-size:13px;font-weight:500;color:var(--sub);">· 개발4팀</span></div>
@@ -414,7 +316,7 @@ footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
       <div class="career-role">모바일 포렌식 연구팀 인턴십</div>
       <ul class="bl">
         <li>모바일 앱 데이터 암호화·복호화 분석</li>
-        <li>모바일 기기 취약점 리서치</li>
+        <li>모바일 기기 보안 취약점 리서치</li>
         <li>해외 시장 모바일 기기 현황 조사</li>
       </ul>
     </div>
@@ -422,14 +324,14 @@ footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
 </section>
 
 <!-- 학력·자격증 -->
-<section id="education">
+<section id="education" style="background:#fff;">
   <div class="container">
     <div class="section-label">Education &amp; Qualifications</div>
     <div class="section-title">학력 · 자격증 · 병역</div>
     <div class="info-grid">
       <div class="info-card">
         <div class="info-card-title">학력</div>
-        <div class="info-row"><span class="dt">2015.03 ~ 2021.02</span><div><div class="nm">세종대학교</div><div class="sub">정보보호학과 졸업 (4.14/4.5)</div></div></div>
+        <div class="info-row"><span class="dt">2015.03 ~ 2021.02</span><div><div class="nm">세종대학교</div><div class="sub">정보보호학과 졸업 (GPA 4.14/4.5)</div></div></div>
         <div class="info-row"><span class="dt">2012.03 ~ 2015.02</span><div><div class="nm">월계고등학교</div><div class="sub">이과계열 졸업</div></div></div>
       </div>
       <div class="info-card">
@@ -445,46 +347,21 @@ footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
 </section>
 
 <!-- 기타 활동 -->
-<section id="activities" style="background:#f8fafc;">
+<section id="activities">
   <div class="container">
     <div class="section-label">Activities</div>
     <div class="section-title">기타 활동 및 경험</div>
     <div class="act-list">
-      <div class="act-item">
-        <div class="act-dt">2020.03 ~ 2020.12</div>
-        <div class="act-main">
-          <div class="nm">세종대학교 코딩 실습 조교</div>
-          <div class="sub">교내 아르바이트 | C, Python 실습 교육 보조 · 학생 커뮤니케이션 및 교육 역량 향상</div>
-        </div>
-      </div>
-      <div class="act-item">
-        <div class="act-dt">2019.08 ~ 2019.12</div>
-        <div class="act-main">
-          <div class="nm">한국과학창의재단 대학생 봉사단</div>
-          <div class="sub">강북중학교 과학실험 및 코딩 교육 지원 | 자유학기제 수업지원인력풀 활동</div>
-        </div>
-      </div>
-      <div class="act-item">
-        <div class="act-dt">2018.09 ~ 2018.12</div>
-        <div class="act-main">
-          <div class="nm">쓰리제이에듀 중계점 아르바이트</div>
-          <div class="sub">영어학원 조교 | 수업 보조 및 학생 관리</div>
-        </div>
-      </div>
-      <div class="act-item">
-        <div class="act-dt">2016.11 ~ 2018.08</div>
-        <div class="act-main">
-          <div class="nm">군 복무 (카투사 병장 만기전역)</div>
-          <div class="sub">행정병 및 운전병</div>
-        </div>
-      </div>
+      <div class="act-item"><div class="act-dt">2020.03 ~ 2020.12</div><div class="act-main"><div class="nm">세종대학교 코딩 실습 조교</div><div class="sub">C, Python 실습 교육 보조 · 학생 커뮤니케이션 및 교육 역량 향상</div></div></div>
+      <div class="act-item"><div class="act-dt">2019.08 ~ 2019.12</div><div class="act-main"><div class="nm">한국과학창의재단 대학생 봉사단</div><div class="sub">강북중학교 과학실험 및 코딩 교육 지원 · 자유학기제 수업지원인력풀 활동</div></div></div>
+      <div class="act-item"><div class="act-dt">2018.09 ~ 2018.12</div><div class="act-main"><div class="nm">쓰리제이에듀 중계점 아르바이트</div><div class="sub">영어학원 조교 · 수업 보조 및 학생 관리</div></div></div>
+      <div class="act-item"><div class="act-dt">2016.11 ~ 2018.08</div><div class="act-main"><div class="nm">군 복무 (카투사 병장 만기전역)</div><div class="sub">행정병 및 운전병</div></div></div>
     </div>
   </div>
 </section>
 
-<!-- 푸터 -->
 <footer>
-  <p>© 2025 조관용 · <a href="mailto:kwanyongcho7@naver.com">kwanyongcho7@naver.com</a></p>
+  <p>© 2025 조관용 · <a href="mailto:kwanyongcho7@naver.com">kwanyongcho7@naver.com</a> · <a href="gallery.html">활동 갤러리</a></p>
 </footer>
 
 </body>

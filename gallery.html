@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>활동 갤러리 | 조관용</title>
+<meta name="description" content="조관용의 해외 전시회, 교육 수행, 수상 활동 사진 갤러리">
+<style>
+:root {
+  --navy: #1A3560;
+  --blue: #2563EB;
+  --blue-light: #EFF6FF;
+  --dark: #0f1f3d;
+  --text: #1e293b;
+  --sub: #64748b;
+  --border: #e2e8f0;
+  --green: #059669;
+  --green-light: #ECFDF5;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Malgun Gothic', '맑은 고딕', -apple-system, sans-serif; color: var(--text); background: #f1f5f9; font-size: 15px; line-height: 1.7; }
+
+/* ── 네비 ── */
+nav { position: fixed; top: 0; left: 0; right: 0; background: var(--navy); padding: 0 32px; height: 56px; display: flex; align-items: center; justify-content: space-between; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.25); }
+.nav-logo { color: #fff; font-weight: 800; font-size: 17px; letter-spacing: 1px; text-decoration: none; }
+.nav-links { display: flex; gap: 24px; list-style: none; }
+.nav-links a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: #fff; }
+
+/* ── 페이지 헤더 ── */
+.page-header { background: linear-gradient(135deg, var(--dark) 0%, var(--navy) 60%, #1e40af 100%); padding: 100px 24px 52px; text-align: center; color: #fff; }
+.page-header-badge { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.9); padding: 4px 16px; border-radius: 20px; font-size: 11px; letter-spacing: 2px; margin-bottom: 16px; }
+.page-header h1 { font-size: clamp(28px, 5vw, 44px); font-weight: 900; letter-spacing: 4px; margin-bottom: 10px; }
+.page-header p { font-size: 14px; color: rgba(255,255,255,0.65); }
+
+/* ── 공통 ── */
+.container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+main { padding: 56px 0 72px; }
+
+/* ── 카테고리 섹션 ── */
+.gallery-section { margin-bottom: 60px; }
+.category-header { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 2px solid var(--border); }
+.category-icon { font-size: 28px; }
+.category-label { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--blue); text-transform: uppercase; margin-bottom: 2px; }
+.category-title { font-size: 22px; font-weight: 800; color: var(--navy); }
+
+/* ── 포토 그리드 ── */
+.photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.photo-grid.single { grid-template-columns: 1fr; max-width: 540px; }
+@media (max-width: 600px) { .photo-grid { grid-template-columns: 1fr; } }
+
+.photo-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; }
+.photo-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(37,99,235,0.12); }
+.photo-card img { width: 100%; height: 280px; object-fit: cover; display: block; background: #e2e8f0; }
+.photo-info { padding: 16px 20px; }
+.photo-title { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+.photo-desc { font-size: 12.5px; color: var(--sub); line-height: 1.6; }
+.photo-badge { display: inline-block; margin-top: 10px; background: var(--blue-light); color: var(--blue); font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 10px; }
+.photo-badge.green { background: var(--green-light); color: var(--green); }
+.photo-badge.gold { background: #fef9c3; color: #92400e; }
+
+/* ── 백버튼 ── */
+.back-btn { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 36px; padding: 9px 20px; background: var(--navy); color: #fff; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; transition: background 0.2s; }
+.back-btn:hover { background: var(--blue); }
+
+/* ── 푸터 ── */
+footer { background: var(--dark); color: rgba(255,255,255,0.5); text-align: center; padding: 28px 24px; font-size: 13px; }
+footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
+
+@media (max-width: 640px) {
+  nav { padding: 0 16px; }
+  .nav-links { gap: 14px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">조관용</a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">소개</a></li>
+    <li><a href="index.html#domains">전문분야</a></li>
+    <li><a href="index.html#career">경력</a></li>
+    <li><a href="index.html#skills">스킬</a></li>
+    <li><a href="gallery.html" class="active">갤러리</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-badge">ACTIVITY GALLERY</div>
+  <h1>활동 갤러리</h1>
+  <p>해외 전시회 · 보안 교육 수행 · 수상 내역</p>
+</div>
+
+<main>
+<div class="container">
+
+  <a href="index.html" class="back-btn">← 포트폴리오로 돌아가기</a>
+
+  <!-- 해외 전시회 -->
+  <div class="gallery-section">
+    <div class="category-header">
+      <div class="category-icon">🌏</div>
+      <div>
+        <div class="category-label">Global Exhibition</div>
+        <div class="category-title">해외 전시회 참가</div>
+      </div>
+    </div>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="imgs/expo1.png" alt="Techno Security 전시회 미국">
+        <div class="photo-info">
+          <div class="photo-title">Techno Security 전시회</div>
+          <div class="photo-desc">미국 현지 보안 전문 전시회 참가.<br>디지털 포렌식 솔루션 홍보 및 글로벌 파트너십 구축.</div>
+          <span class="photo-badge">🇺🇸 미국</span>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="imgs/expo2.jpg" alt="Data Focus 전시회 크로아티아">
+        <div class="photo-info">
+          <div class="photo-title">Data Focus 전시회</div>
+          <div class="photo-desc">크로아티아 현지 데이터 포렌식 전시회 참가.<br>유럽 수사기관 및 파트너 대상 기술 소개.</div>
+          <span class="photo-badge">🇭🇷 크로아티아</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 교육 수행 -->
+  <div class="gallery-section">
+    <div class="category-header">
+      <div class="category-icon">🎓</div>
+      <div>
+        <div class="category-label">Education & Training</div>
+        <div class="category-title">해외 보안 교육 수행</div>
+      </div>
+    </div>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="imgs/edu1.png" alt="인도네시아 교육 수료식">
+        <div class="photo-info">
+          <div class="photo-title">인도네시아 교육 수료식</div>
+          <div class="photo-desc">현지 수사기관 대상 디지털 포렌식 기술 교육 수료식.<br>현장 실습 중심 커리큘럼 진행.</div>
+          <span class="photo-badge green">🇮🇩 인도네시아</span>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="imgs/edu2.jpg" alt="실습 교육 현장">
+        <div class="photo-info">
+          <div class="photo-title">실습 교육 현장</div>
+          <div class="photo-desc">해외 수사기관 실무 담당자 대상 핸즈온 교육 진행.<br>포렌식 도구 실습 및 케이스 스터디 수행.</div>
+          <span class="photo-badge green">현장 실습</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 수상 -->
+  <div class="gallery-section">
+    <div class="category-header">
+      <div class="category-icon">🏆</div>
+      <div>
+        <div class="category-label">Award</div>
+        <div class="category-title">수상 내역</div>
+      </div>
+    </div>
+    <div class="photo-grid single">
+      <div class="photo-card">
+        <img src="imgs/award.png" alt="GMDSOFT 2023 우수사원 시상식">
+        <div class="photo-info">
+          <div class="photo-title">GMDSOFT 2023 우수사원 선정</div>
+          <div class="photo-desc">글로벌 기술지원 및 해외 파트너십 강화에 기여한 공로로<br>2023년 GMDSOFT 우수사원으로 선정.</div>
+          <span class="photo-badge gold">🥇 우수사원 2023</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer>
+  <p>© 2025 조관용 · <a href="mailto:sulin0317@naver.com">sulin0317@naver.com</a> · <a href="index.html">포트폴리오 홈</a></p>
+</footer>
+
+</body>
+</html>
